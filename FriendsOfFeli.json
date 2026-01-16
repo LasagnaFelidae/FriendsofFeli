@@ -1,0 +1,14 @@
+{
+	"id": "FriendsOfFeli",
+	"name": "Friends Of Feli",
+	"author": ["LasagnaFelidae"],
+	"description": "Awesome",
+	"prefix": "FriendsOfFeli",
+	"badge_colour": "fc8048",
+	"dependencies": [
+		"Steamodded (>=1.*)",
+		"Lovely (>=0.6)"
+	],
+	"main_file": "FriendsOfFeli.lua",
+	"version": "1.0.0"
+}
